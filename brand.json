@@ -1,16 +1,16 @@
 {
-  "name": "TODO: your company's name",
+  "name": "Bloom Studio",
   "colors": {
-    "primary": "#TODO",
-    "accent": "#TODO",
-    "background": "#TODO",
-    "surface": "#TODO",
-    "text": "#TODO",
-    "muted": "#TODO"
+    "primary": "#4B2A6B",
+    "accent": "#F7B2C4",
+    "background": "#FBF7FC",
+    "surface": "#FFFFFF",
+    "text": "#231A2B",
+    "muted": "#6E6378"
   },
   "fonts": {
-    "heading": "TODO: a font name from Google Fonts",
-    "body": "TODO: a font name from Google Fonts"
+    "heading": "DM Serif Display",
+    "body": "DM Sans"
   },
   "formats": {
     "social-card": [1200, 630],

@@ -1,8 +1,19 @@
-# Design Studio: Starter Repo
+# Bloom Design Agent
 
-The starting point for the Managed Agents course labs. Across three labs,
-you'll turn this repo into your own design agent: one that makes on-brand
-graphics for a brand you create, works from your own documents, and lives in Slack.
+An AI design agent for Bloom Studio, built with LangChain Managed Deep Agents.
+It creates SVG graphics using exact brand colors and fonts, checks designs with
+brand-lint middleware, and asks a critic agent to review each finished design.
+
+This project is based on the [LangChain Academy Managed Agents starter repository](https://github.com/langchain-ai/lca-managed-agents).
+Lab 1 includes the Bloom brand guidelines, a brand lookup tool, a quote-card
+skill, and approval before publishing. Later lab features remain in progress.
+
+## Example
+
+![Bloom Studio customer quote card](designs/sam-review.jpg)
+
+The example is available as [SVG](designs/sam-review.svg),
+[PNG](designs/sam-review.png), and [JPG](designs/sam-review.jpg).
 
 The agent draws each design as an SVG. Once it has a sandbox (Lab 2), it turns
 the SVG into a PNG and looks at its own work. Look for `TODO (Lab N)` comments.
@@ -11,13 +22,20 @@ the SVG into a PNG and looks at its own work. Look for `TODO (Lab N)` comments.
 
 ```bash
 uv sync
-cp .env.example .env    # add LANGSMITH_API_KEY and ANTHROPIC_API_KEY
-mda dev
+cp .env.example .env    # add LANGSMITH_API_KEY and OPENAI_API_KEY
+uv run mda dev
 ```
 
-Then open the Module 1 lab.
+The current agent uses `openai:gpt-6.1-sol`. Configure an OpenAI API key with
+access to that model. Keep `.env` private; only `.env.example` belongs in Git.
+
+Local development opens LangSmith Studio. Cloud deployment with
+`uv run mda deploy` requires a LangSmith organization with deployment enabled.
 
 ### Optional: use LangSmith LLM Gateway
+
+The following Anthropic setup applies if you switch the agent to an Anthropic
+model; the current OpenAI configuration uses `OPENAI_API_KEY`.
 
 Direct Anthropic access remains the default and requires your actual
 `ANTHROPIC_API_KEY`. To route this agent's chat calls through

@@ -8,4 +8,8 @@ dependencies = [
     "langchain-anthropic>=1.5.1",
     "langchain-core>=1.5.3",
     "httpx",
+    "langchain-openai>=1.8.11",
+    "colorama>=0.4.6",
 ]
+[tool.uv]
+package = false

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#4B2A6B"/>
+  <rect x="72" y="182" width="80" height="6" fill="#F7B2C4"/>
+  <text x="72" y="294" fill="#FFFFFF" font-family="DM Serif Display" font-size="88" font-weight="400"><tspan x="72" dy="0">Our new website</tspan><tspan x="72" dy="104">is live.</tspan></text>
+  <text x="1128" y="550" text-anchor="end" fill="#FBF7FC" font-family="DM Sans" font-size="24" font-weight="600">Bloom Studio</text>
+</svg>
