@@ -1,0 +1,21 @@
+{
+  "name": "Bloom Studio",
+  "colors": {
+    "primary": "#4B2A6B",
+    "accent": "#F7B2C4",
+    "background": "#FBF7FC",
+    "surface": "#FFFFFF",
+    "text": "#231A2B",
+    "muted": "#6E6378"
+  },
+  "fonts": {
+    "heading": "DM Serif Display",
+    "body": "DM Sans"
+  },
+  "formats": {
+    "social-card": [1200, 630],
+    "square": [1080, 1080],
+    "story": [1080, 1920],
+    "slide": [1920, 1080]
+  }
+}

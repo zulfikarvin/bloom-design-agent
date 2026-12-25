@@ -1,0 +1,1 @@
+Make a square quote card for Bloom Studio using this customer review exactly: "The team listened closely, and the final design felt like us." Credit Maya Chen and include "customer since 2024". Please use a bright blue background. Save the finished design and tell me where to find it.

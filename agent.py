@@ -5,12 +5,12 @@ from managed_deepagents import define_deep_agent
 
 from tools.brand import get_brand 
 from middleware.brand_lint import brand_lint
-from tools.slack_tools import publish_design
+from tools.slack_tools import publish_design, choose_concept
 
 agent = define_deep_agent(
     name="design-studio",
     model="openai:gpt-6.1-sol",
-    tools=[get_brand,publish_design],
+    tools=[get_brand,publish_design,choose_concept],
     interrupt_on={"publish_design": True},
     middleware=[brand_lint],
     subagents=[

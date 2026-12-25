@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "skills": {
+    "eval-engineering": {
+      "source": "langchain-ai/langchain-skills",
+      "sourceType": "github",
+      "skillPath": "skills/.legacy/eval-engineering/SKILL.md",
+      "computedHash": "eadd75e5e2c84d0b160f77fc029f0da01c403f63ee5978de35bf02479604deb1"
+    },
+    "langchain-eval-engineering": {
+      "source": "langchain-ai/langchain-skills",
+      "sourceType": "github",
+      "skillPath": "skills/langchain-eval-engineering/SKILL.md",
+      "computedHash": "5da1c14e6ff2a690ef9b9bcbde26f437ad4ab343ead00692bbbbbe54394d5d17"
+    }
+  }
+}
