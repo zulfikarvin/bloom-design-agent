@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080">
+  <rect width="1080" height="1080" fill="#FBF7FC"/>
+  <rect x="96" y="112" width="96" height="8" rx="4" fill="#F7B2C4"/>
+  <text x="96" y="310" fill="#231A2B" font-family="DM Sans" font-size="44" font-weight="600">we reached</text>
+  <text x="86" y="580" fill="#4B2A6B" font-family="DM Serif Display" font-size="320" font-weight="400">500</text>
+  <text x="96" y="680" fill="#231A2B" font-family="DM Sans" font-size="44" font-weight="600">customers this month.</text>
+  <text x="96" y="976" fill="#6E6378" font-family="DM Sans" font-size="24" font-weight="400">Source: user-provided figure</text>
+</svg>

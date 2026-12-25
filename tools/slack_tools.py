@@ -94,3 +94,12 @@ async def choose_concept(question: str, options: list[str], runtime: ManagedDeep
 
     response = interrupt({INTERRUPT_CORRELATION_KEY: correlation_id})
     return f"The user chose: {options[int(response['action'].removeprefix('concept-'))]}"
+
+
+from managed_deepagents import define_sandbox
+
+sandbox = define_sandbox(
+    docker_image="python:3.12-slim-bookworm",
+    default_timeout=300,
+    idle_ttl_seconds=1800,
+)
